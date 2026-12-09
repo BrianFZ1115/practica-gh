@@ -3,7 +3,7 @@
 
 def saludar(nombre: str) -> str:
 	"""Devuelve un saludo personalizado."""
-	return f"Hola, {nombre}. Bienvenido/a a Git y Python."
+	return f"Hola, {nombre}. Bienvenido a Git y Python, con que quieres empezar."
 def main() -> None:
 	nombre = input("Como te llamas? ").strip()
 	if not nombre:
